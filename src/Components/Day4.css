@@ -1,0 +1,35 @@
+.team{
+    margin-left:2vh;
+    margin-right:2vh;
+    margin-bottom:2vh;
+    transition: transform 0.3s ease;
+    background: Linear-gradient(lightpink,lightblue);
+     backdrop-filter: blur(10px);
+   
+   
+    
+
+}
+.teamCard{
+   margin-left: 2vh;
+   display: flex;
+   flex-wrap: wrap;
+}
+body{
+    color:tomato;
+    background-color:aliceblue ;
+}
+.team:hover{
+    transform: scale(1.05);
+    border-radius:10px;
+    backdrop-filter: blur(10vh);
+  
+    
+
+}
+.load{
+   margin-bottom: 100vh;
+   display:flex;
+   justify-content:center;
+    align-items:center;
+}
